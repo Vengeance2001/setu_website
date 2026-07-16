@@ -1,0 +1,74 @@
+[
+    {
+      "id": 1,
+      "name": "Birth Certificate",
+      "documents": [
+      "Aadhaar Card",
+      "Hospital Certificate",
+      "Passport Size Photo"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Income Certificate",
+      "documents": [
+      "Aadhaar Card",
+      "Hospital Certificate",
+      "Passport Size Photo"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Caste Certificate",
+      "documents": [
+      "Aadhaar Card",
+      "Hospital Certificate",
+      "Passport Size Photo"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Cast Validity",
+      "documents": [
+      "Aadhaar Card",
+      "Hospital Certificate",
+      "Passport Size Photo"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Driving License",
+      "documents": [
+      "Aadhaar Card",
+      "Hospital Certificate",
+      "Passport Size Photo"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Passport Services",
+      "documents": [
+      "Aadhaar Card",
+      "Hospital Certificate",
+      "Passport Size Photo"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "PAN Card",
+      "documents": [
+      "Aadhaar Card",
+      "Hospital Certificate",
+      "Passport Size Photo"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "ADHAR Card",
+      "documents": [
+      "Aadhaar Card",
+      "Hospital Certificate",
+      "Passport Size Photo"
+      ]
+    }
+  ]
